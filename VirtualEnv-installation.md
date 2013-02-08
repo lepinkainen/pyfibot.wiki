@@ -16,9 +16,9 @@
 
 Now the bot will generate a basic config for you
 
-  # mv bot.config.example bot.config
-  # $EDITOR bot.config
-  # mv bot.config pyfibot/
-  # ./run.sh
+  1. mv bot.config.example bot.config
+  2. $EDITOR bot.config
+  3. mv bot.config pyfibot/
+  4. ./run.sh
 
 Now the bot should be up and running.
