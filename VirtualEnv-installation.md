@@ -11,7 +11,7 @@
   1. git clone git@github.com:lepinkainen/pyfibot.git
   2. cd pyfibot
   3. virtualenv --no-site-packages .
-  4. bin/pip install pyyaml twisted requests imdbpy beautifulsoup pyopenssl
+  4. bin/pip install -r requirements.txt
   5. ./run.sh
 
 Now the bot will generate a basic config for you
