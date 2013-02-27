@@ -12,7 +12,7 @@ sudo apt-get install build-essential python-dev libxml2-dev libxslt-dev
 ``` 
 $ git clone git://github.com/lepinkainen/pyfibot.git
 $ cd pyfibot
-$ python bootstrap.py
+$ python bootstrap.py --no-site-packages
 ``` 
 ## Method 2
 ``` 
