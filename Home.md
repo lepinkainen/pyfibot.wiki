@@ -4,4 +4,4 @@ Welcome to the pyfibot wiki!
 
 [Modules](Modules)
 
-[Module HOWTO](Module_HOWTO)
+[Module HOWTO](Module-HOWTO)
