@@ -7,3 +7,5 @@ networks:
     is_ssl: True
     port: 6697
 ```
+
+Currently all certificates are accepted so please verify it manually. Probably verfication can be forced in Twisted, but this has not been implemented yet.
