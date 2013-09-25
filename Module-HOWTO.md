@@ -21,7 +21,7 @@ You can write a handler for all irc-input (privmsg). This handler will receive a
 ```
 import logging
 
-log = logging.getlogger("myprivmsghandler")
+log = logging.getLogger("myprivmsghandler")
 def handle_privmsg(bot, user, channel, msg):
   log.info("I received a message: %s" % msg)
 ```
@@ -45,7 +45,7 @@ Call a method or function consecutively:
 import logging
 from twisted.internet import reactor
 
-log = logging.getlogger("motionmachine")
+log = logging.getLogger("motionmachine")
 
 def init(bot):
     """Called when the bot is loaded and on rehash"""
