@@ -32,7 +32,7 @@ There is also handler for urls:
 ```
 import logging
 
-log = logging.getlogger("myurlhandler")
+log = logging.getLogger("myurlhandler")
 def handle_url(bot, user, channel, msg):
   log.info("I received a url: %s" % msg)
 ```
