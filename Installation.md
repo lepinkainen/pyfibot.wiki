@@ -22,6 +22,7 @@ $ virtualenv --no-site-packages .
 $ bin/pip install -r requirements.txt
 ``` 
 
+## Starting the bot
 Now you can edit the example configuration to suit your needs and rename it to config.yml
 ``` 
 cp example.yml config.yml
