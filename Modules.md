@@ -1,5 +1,12 @@
 # Modules
 
+## module_wolfram_alpha
+
+Set the appid in the bot configuration:
+
+    module_wolfram_alpha:
+      appid: APPLICATION-ID-HERE
+
 ## module_urltitle
 
 ### Twitter
