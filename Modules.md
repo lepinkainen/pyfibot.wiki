@@ -2,7 +2,7 @@
 
 ## module_wolfram_alpha
 
-Set the appid in the bot configuration:
+Set the appid in the bot configuration at the root level:
 
     module_wolfram_alpha:
       appid: APPLICATION-ID-HERE
