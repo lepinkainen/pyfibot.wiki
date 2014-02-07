@@ -19,6 +19,7 @@ $ python bootstrap.py --no-site-packages
 $ git clone git://github.com/lepinkainen/pyfibot.git
 $ cd pyfibot
 $ virtualenv --no-site-packages .
+$ bin/pip install --upgrade pip setuptools
 $ bin/pip install -r requirements.txt
 ``` 
 
