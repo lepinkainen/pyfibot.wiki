@@ -14,4 +14,4 @@ This RSS module is still under development. If you do use this module, please sh
 
 # Future functionality
 * Full UTF-8 support. Old issue #50 from 2012
-* Support for etag and last-modified for feeds. Old issue #39 from 2011
+* Support for etag and last-modified for feeds. Old issue #39 from 2011 http://www.feedparser.org/docs/http-etag.html
