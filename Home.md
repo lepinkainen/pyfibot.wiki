@@ -1,4 +1,4 @@
-Welcome to the pyfibot wiki!
+Welcome to the pyfibot wiki! Feel free to create or request more documentation.
 
 * [[Installation instructions|Installation]]
 * [[Modules]]
