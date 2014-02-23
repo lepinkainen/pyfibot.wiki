@@ -26,7 +26,7 @@ $ bin/pip install -r requirements.txt
 ## Starting the bot
 Now you can edit the [example configuration](https://github.com/lepinkainen/pyfibot/blob/master/example.yml) to suit your needs and rename it to config.yml
 ``` 
-cp example.yml config.yml
+$ cp example.yml config.yml
 $ $EDITOR config.yml
 $ ./run.sh
 ``` 
