@@ -11,3 +11,7 @@ This RSS module is still under development. If you do use this module, please sh
 # Known defects
 * If bot does not start outputting items from first RSS feed try restarting
 * Bot does not function normally if you have one instance in several IRC networks with same channel name
+
+# Future functionality
+* Full UTF-8 support. Old issue #50 from 2012
+* Support for etag and last-modified for feeds. Old issue #39 from 2011
