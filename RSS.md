@@ -11,6 +11,8 @@ This RSS module is still under development. If you do use this module, please sh
 # Known defects
 * If bot does not start outputting items from first RSS feed try restarting
 * Bot does not function normally if you have one instance in several IRC networks with same channel name
+* Several unicode problems
+* Bot not saying stuff in the channel even there is printed status 1
 
 # Future functionality
 * Full UTF-8 support. Old issue #50 from 2012
