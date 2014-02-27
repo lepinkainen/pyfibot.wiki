@@ -8,13 +8,8 @@ You can install them all with:
 sudo apt-get install build-essential python-dev libxml2-dev libxslt-dev libssl-dev zlib1g-dev
 ``` 
 
-## Method 1
-``` 
-$ git clone git://github.com/lepinkainen/pyfibot.git
-$ cd pyfibot
-$ python bootstrap.py --no-site-packages
-``` 
-## Method 2
+## Install
+Clone pyfibot from GitHub, setup virtualenv, upgrade tools and install requirements.
 ``` 
 $ git clone git://github.com/lepinkainen/pyfibot.git
 $ cd pyfibot
