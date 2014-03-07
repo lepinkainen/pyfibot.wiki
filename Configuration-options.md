@@ -1,4 +1,3 @@
-## Main
 <dl>
   <dt>nick</dt>
     <dd><b>Sets nickname for bot.</b></dd>
