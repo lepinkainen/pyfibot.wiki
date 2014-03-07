@@ -31,6 +31,8 @@ Dictionary of networks, key is network alias.
     <dd>Authentication service to use. Must be set, otherwise authentication will be passed. Default: None</dd>
   <dt>authcommand</dt>
     <dd>Command string to send to the authentication service. Default: "IDENTIFY %(authname)s %(authpass)s</dd>
+  <dt>authdelay</dt>
+    <dd>Time to wait before joining the channels after authentication (in seconds). Default: None</dd>
 </dl>
 
 ### logging
