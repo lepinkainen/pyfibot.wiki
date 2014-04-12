@@ -6,7 +6,7 @@ You'll need a few system packages to install the bot; `build-essential` and `pyt
 
 You can install them all with: 
 ``` 
-sudo apt-get install build-essential python-dev libxml2-dev libxslt-dev libssl-dev zlib1g-dev git-core python-virtualenv
+sudo apt-get install build-essential python-dev libxml2-dev libxslt-dev libssl-dev zlib1g-dev git-core python-virtualenv libyaml-dev libffi-dev
 ``` 
 
 ## Install
