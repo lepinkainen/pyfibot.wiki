@@ -44,20 +44,43 @@ Call a method or function consecutively:
 ```
 import logging
 from twisted.internet import reactor
+import twisted.internet.error
 
 log = logging.getLogger("motionmachine")
+machine = None
+factory = None
 
-def init(bot):
-    """Called when the bot is loaded and on rehash"""
+
+def init(factoryref):
+    ''' Called when the bot is loaded and on rehash '''
+    global factory
+    factory = factoryref
+    # Just to be sure, finalize first (shouldn't be needed though)
+    finalize()
+    # Start machine with 60 second interval
     perpetual_motion_machine(60)
 
+
+def finalize():
+    ''' Called before rehash, stops machine if needed '''
+    global machine
+    # If machine exists, cancel it
+    if machine:
+        try:
+            machine.cancel()
+        except twisted.internet.error.AlreadyCalled:
+            pass
+    machine = None
+
+
 def perpetual_motion_machine(delay):
-    """
-    This will execute itself every five seconds
-    """
-    log.info('Hello World!')
-    reactor.callLater(delay, perpetual_motion_machine, delay)
+    ''' Run at set interval, calls self with the same delay '''
+    global machine
+    global factory
 
-
-perpetual_motion_machine(5)
+    bot_instance = factory.find_bot_for_network('nerv')
+    # If bot instance was found, say something to channel
+    if bot_instance:
+        bot_instance.say('#pyfibot', 'Hello world!')
+    machine = reactor.callLater(delay, perpetual_motion_machine, delay)
 ```
