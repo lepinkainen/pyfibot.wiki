@@ -12,7 +12,7 @@ sudo apt-get install build-essential python-dev libxml2-dev libxslt-dev libssl-d
 ## Install
 Clone pyfibot from GitHub, setup virtualenv, upgrade tools and install requirements.
 ``` 
-$ git clone git://github.com/lepinkainen/pyfibot.git
+$ git clone https://github.com/lepinkainen/pyfibot.git
 $ cd pyfibot
 $ virtualenv --no-site-packages .
 $ bin/pip install --upgrade pip setuptools
