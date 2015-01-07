@@ -16,7 +16,6 @@ $ git clone https://github.com/lepinkainen/pyfibot.git
 $ cd pyfibot
 $ virtualenv --no-site-packages .
 $ bin/pip install --upgrade pip setuptools
-$ bin/pip install --allow-all-external "argparse>=1.2.1"
 $ bin/pip install -r requirements.txt
 ``` 
 
