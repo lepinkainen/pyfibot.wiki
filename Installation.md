@@ -1,7 +1,7 @@
 # Manually installing pyfibot to a virtualenv
 
 ## Preconditions
-You'll need a few system packages to install the bot; `build-essential` and `python-dev` to install Twisted. Additionally IMDb integration and title fetching need lxml, so both `libxml2-dev` and `libxslt-dev`are required.
+You'll need a few system packages to install the bot; `build-essential` and `python-dev` to install Twisted. 
 `python-virtualenv`is required, as it's the preferred (and only supported) method of installation. To fetch the bot from GitHub, `git-core` is required.
 
 You can install them all with: 
