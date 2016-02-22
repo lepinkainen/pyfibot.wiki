@@ -1,5 +1,8 @@
 # Modules
 
+## Enabling or disabling modules
+All .py files in the `modules/` subdirectory will be loaded. If you don't want a module to load for some reason, move it to the `available/` folder or any subfolder of your choosing.
+
 ## module_wolfram_alpha
 
 Set the appid in the bot configuration at the root level:
