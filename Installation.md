@@ -2,20 +2,20 @@
 
 ## Preconditions
 You'll need a few system packages to install the bot; `build-essential` and `python-dev` to install Twisted. 
-`python-virtualenv`is required, as it's the preferred (and only supported) method of installation. To fetch the bot from GitHub, `git-core` is required.
+To fetch the bot from GitHub, `git` is required. The rest are libraries used to build some of the packages installed via pip.
 
 You can install them all with: 
 ``` 
-sudo apt-get install build-essential python-dev libxml2-dev libxslt-dev libssl-dev zlib1g-dev git-core python-virtualenv libyaml-dev libffi-dev
+sudo apt-get install git build-essential python-dev python-pip libxml2-dev libxslt-dev libssl-dev zlib1g-dev libyaml-dev libffi-dev
 ``` 
 
 ## Install
 Clone pyfibot from GitHub, setup virtualenv, upgrade tools and install requirements.
 ``` 
+$ bin/pip install --upgrade pip setuptools virtualenv
 $ git clone https://github.com/lepinkainen/pyfibot.git
 $ cd pyfibot
 $ virtualenv --no-site-packages .
-$ bin/pip install --upgrade pip setuptools
 $ bin/pip install -r requirements.txt
 ``` 
 
