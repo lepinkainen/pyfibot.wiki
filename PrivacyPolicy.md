@@ -1,0 +1,1 @@
+We don't store anything, nor do we cache anything. Your privacy is secure.
