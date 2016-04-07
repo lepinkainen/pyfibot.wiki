@@ -27,3 +27,19 @@ $ $EDITOR config.yml
 $ ./run.sh
 ``` 
 Now the bot should be up and running.
+
+# Running with docker
+
+Edit the [example configuration](https://github.com/lepinkainen/pyfibot/blob/master/example.yml) file and save it to the docker host.
+
+Get the docker image:
+```
+docker pull lepinkainen/pyfibot
+```
+
+Run it:
+```
+docker run -v /path/to/config.yml/:/config lepinkainen/pyfibot
+```
+
+Done!
