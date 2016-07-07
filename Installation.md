@@ -6,16 +6,16 @@ To fetch the bot from GitHub, `git` is required. The rest are libraries used to 
 
 You can install them all with: 
 ``` 
-sudo apt-get install git build-essential python-dev python-pip libxml2-dev libxslt-dev libssl-dev zlib1g-dev libyaml-dev libffi-dev
+sudo apt-get install git build-essential python-dev python-pip python-virtualenv libxml2-dev libxslt-dev libssl-dev zlib1g-dev libyaml-dev libffi-dev
 ``` 
 
 ## Install
 Clone pyfibot from GitHub, setup virtualenv, upgrade tools and install requirements.
 ``` 
-$ bin/pip install --upgrade pip setuptools virtualenv
 $ git clone https://github.com/lepinkainen/pyfibot.git
 $ cd pyfibot
 $ virtualenv --no-site-packages .
+$ bin/pip install --upgrade pip setuptools
 $ bin/pip install -r requirements.txt
 ``` 
 
