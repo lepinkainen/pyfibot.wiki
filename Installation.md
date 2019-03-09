@@ -14,9 +14,7 @@ Clone pyfibot from GitHub, setup virtualenv, upgrade tools and install requireme
 ``` 
 $ git clone https://github.com/lepinkainen/pyfibot.git
 $ cd pyfibot
-$ virtualenv --no-site-packages .
-$ bin/pip install --upgrade pip setuptools
-$ bin/pip install -r requirements.txt
+$ pipenv install
 ``` 
 
 ## Starting the bot
@@ -24,11 +22,11 @@ Now you can edit the [example configuration](https://github.com/lepinkainen/pyfi
 ``` 
 $ cp example.yml config.yml
 $ $EDITOR config.yml
-$ ./run.sh
+$ pipenv run pyfibot/pyfibot.py config.yml
 ``` 
 Now the bot should be up and running.
 
-# Running with docker
+# Running with docker (DEPRECATED FOR NOW)
 
 Edit the [example configuration](https://github.com/lepinkainen/pyfibot/blob/master/example.yml) file and save it to the docker host.
 
