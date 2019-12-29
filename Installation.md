@@ -6,7 +6,7 @@ To fetch the bot from GitHub, `git` is required. The rest are libraries used to 
 
 You can install them all with: 
 ``` 
-sudo apt-get install git build-essential python-dev python-pip python-virtualenv libxml2-dev libxslt-dev libssl-dev zlib1g-dev libyaml-dev libffi-dev
+sudo apt-get install git build-essential python-dev python-pip python-virtualenv libxml2-dev libxslt-dev libssl-dev zlib1g-dev libyaml-dev libffi-dev pipenv
 ``` 
 
 ## Install
