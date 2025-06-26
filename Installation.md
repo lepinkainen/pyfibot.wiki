@@ -1,43 +1,27 @@
-# Manually installing pyfibot to a virtualenv
+# Running the bot
 
-## Preconditions
-You'll need a few system packages to install the bot; `build-essential` and `python-dev` to install Twisted. 
-To fetch the bot from GitHub, `git` is required. The rest are libraries used to build some of the packages installed via pip.
-
-You can install them all with: 
-``` 
-sudo apt-get install git build-essential python-dev python-pip python-virtualenv libxml2-dev libxslt-dev libssl-dev zlib1g-dev libyaml-dev libffi-dev pipenv
-``` 
 
 ## Install
-Clone pyfibot from GitHub, setup virtualenv, upgrade tools and install requirements.
-``` 
+Clone pyfibot from GitHub
+```bash
 $ git clone https://github.com/lepinkainen/pyfibot.git
 $ cd pyfibot
-$ pipenv install
 ``` 
+
+Setup `uv`
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
+(Or any other method you prefer, the above works even without root access)
 
 ## Starting the bot
+
 Now you can edit the [example configuration](https://github.com/lepinkainen/pyfibot/blob/master/example.yml) to suit your needs and rename it to config.yml
-``` 
+```bash
 $ cp example.yml config.yml
 $ $EDITOR config.yml
-$ pipenv run pyfibot/pyfibot.py config.yml
+$ uv sync
+§ uv run python3 pyfibot/pyfibot.py config.yml
 ``` 
 Now the bot should be up and running.
-
-# Running with docker (DEPRECATED FOR NOW)
-
-Edit the [example configuration](https://github.com/lepinkainen/pyfibot/blob/master/example.yml) file and save it to the docker host.
-
-Get the docker image:
-```
-docker pull lepinkainen/pyfibot
-```
-
-Run it:
-```
-docker run -v /path/to/config.yml/:/config lepinkainen/pyfibot
-```
-
-Done!
